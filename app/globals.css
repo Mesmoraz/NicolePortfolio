@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import design tokens and typography */
+@import '../design/tokens.css';
+@import '../design/typography.css';

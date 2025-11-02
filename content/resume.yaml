@@ -1,0 +1,162 @@
+# Nicole's Resume Data
+# Edit this file to update your credits and information
+
+personal:
+  name: "Nicole"
+  union_status: "Non-Union" # TODO: Update with actual union status (SAG-AFTRA, AEA, etc.)
+  location: "New York, NY"
+  height: "5'6\"" # TODO: Add actual height
+  vocal_range: "Mezzo-Soprano (G3-G5)" # TODO: Update with actual range
+  
+representation:
+  agency_name: "Seeking Representation" # TODO: Update when signed
+  agent_name: ""
+  contact_email: "nicole.actor@email.com" # TODO: Replace with actual email
+  website: "https://nicole-portfolio.com" # TODO: Update with actual domain
+
+# Credits organized by category
+credits:
+  theatre:
+    - production: "Spring Awakening"
+      role: "Wendla Bergmann"
+      company_or_venue: "Regional Theatre Collective"
+      director: "Jane Director" # TODO: Replace with actual director names
+      year: 2024
+      notes: "Lead role, contemporary movement choreography"
+      
+    - production: "Chicago"
+      role: "Roxie Hart"
+      company_or_venue: "City Theatre Company"
+      director: "Michael Choreographer"
+      year: 2023
+      notes: "Principal role, tap and jazz featured"
+      
+    - production: "The Wild Party"
+      role: "Queenie"
+      company_or_venue: "Black Box Theatre"
+      director: "Sarah Wilson"
+      year: 2023
+      notes: "Ensemble featured, vocal solos"
+      
+  musical_theatre:
+    - production: "Into the Woods"
+      role: "Baker's Wife"
+      company_or_venue: "Summer Stock Theatre"
+      director: "Robert Johnson"
+      year: 2024
+      notes: "Lead role, Sondheim repertoire"
+      
+    - production: "Rent"
+      role: "Mimi Marquez"
+      company_or_venue: "University Theatre"
+      director: "Lisa Brown"
+      year: 2022
+      notes: "Principal role, rock musical styling"
+      
+  film_tv:
+    - production: "Urban Stories"
+      role: "Maya"
+      company_or_venue: "Independent Film"
+      director: "Alex Rivera"
+      year: 2024
+      notes: "Supporting role, dramatic feature"
+      
+    - production: "City Chronicles"
+      role: "Episode Guest"
+      company_or_venue: "Web Series"
+      director: "Various"
+      year: 2023
+      notes: "Recurring character, 3 episodes"
+      
+  dance:
+    - production: "Contemporary Collective"
+      role: "Principal Dancer"
+      company_or_venue: "NYC Dance Project"
+      director: "Maria Fernandez"
+      year: 2024
+      notes: "Original choreography, modern technique"
+      
+    - production: "Jazz Showcase"
+      role: "Featured Performer"
+      company_or_venue: "Broadway Dance Center"
+      director: "Tony Martinez"
+      year: 2023
+      notes: "Commercial jazz, showcase performance"
+
+# Training and Education
+training:
+  acting:
+    - instructor: "Method Acting Studio"
+      discipline: "Method Technique"
+      org: "Lee Strasberg Theatre Institute"
+      year: 2023
+      
+    - instructor: "Shakespeare Workshop"
+      discipline: "Classical Technique"
+      org: "Classical Acting Academy"
+      year: 2022
+      
+  musical_theatre:
+    - instructor: "Voice & Movement"
+      discipline: "Musical Theatre Performance"
+      org: "Broadway Workshop Intensive"
+      year: 2024
+      
+    - instructor: "Song Interpretation"
+      discipline: "Musical Theatre Voice"
+      org: "Private Coach - Jennifer Smith"
+      year: "Ongoing"
+      
+  dance:
+    - instructor: "Ballet Fundamentals"
+      discipline: "Classical Ballet"
+      org: "American Ballet Theatre"
+      year: 2021
+      
+    - instructor: "Contemporary Movement"
+      discipline: "Modern Dance"
+      org: "Martha Graham School"
+      year: 2022
+      
+    - instructor: "Commercial Jazz"
+      discipline: "Jazz/Commercial"
+      org: "Steps on Broadway"
+      year: "2022-2024"
+
+# Special Skills
+skills:
+  dance_styles:
+    - "Contemporary"
+    - "Jazz"
+    - "Ballet"
+    - "Hip-Hop"
+    - "Tap"
+    - "Commercial"
+    
+  vocal_styles:
+    - "Musical Theatre"
+    - "Pop/Rock"
+    - "Contemporary"
+    - "Classical"
+    
+  dialects:
+    - "Standard American"
+    - "British RP"
+    - "Southern American"
+    - "New York"
+    
+  other:
+    - "Stage Combat"
+    - "Piano (intermediate)"
+    - "Guitar (basic)"
+    - "Valid Driver's License"
+    - "Passport Ready"
+
+# TODO Items for Nicole:
+# 1. Replace all placeholder names with actual directors, venues, and companies
+# 2. Update dates to reflect actual performance dates
+# 3. Add any missing recent credits
+# 4. Verify and update training information
+# 5. Update contact information and representation status
+# 6. Add any special skills, certifications, or languages
+# 7. Include any awards, reviews, or notable mentions

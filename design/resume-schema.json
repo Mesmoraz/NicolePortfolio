@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Nicole's Resume Schema",
+  "description": "JSON Schema for validating resume.yaml content",
+  "type": "object",
+  "required": ["personal", "representation", "credits", "training", "skills"],
+  "properties": {
+    "personal": {
+      "type": "object",
+      "required": ["name", "location"],
+      "properties": {
+        "name": { "type": "string" },
+        "union_status": { "type": "string" },
+        "location": { "type": "string" },
+        "height": { "type": "string" },
+        "vocal_range": { "type": "string" }
+      }
+    },
+    "representation": {
+      "type": "object",
+      "required": ["contact_email"],
+      "properties": {
+        "agency_name": { "type": "string" },
+        "agent_name": { "type": "string" },
+        "contact_email": { "type": "string", "format": "email" },
+        "website": { "type": "string", "format": "uri" }
+      }
+    },
+    "credits": {
+      "type": "object",
+      "properties": {
+        "theatre": { "$ref": "#/definitions/creditList" },
+        "musical_theatre": { "$ref": "#/definitions/creditList" },
+        "film_tv": { "$ref": "#/definitions/creditList" },
+        "dance": { "$ref": "#/definitions/creditList" }
+      }
+    },
+    "training": {
+      "type": "object",
+      "patternProperties": {
+        ".*": { "$ref": "#/definitions/trainingList" }
+      }
+    },
+    "skills": {
+      "type": "object",
+      "patternProperties": {
+        ".*": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "creditList": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["production", "role", "company_or_venue"],
+        "properties": {
+          "production": { "type": "string" },
+          "role": { "type": "string" },
+          "company_or_venue": { "type": "string" },
+          "director": { "type": "string" },
+          "year": { "type": ["integer", "string"] },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "trainingList": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["discipline", "org"],
+        "properties": {
+          "instructor": { "type": "string" },
+          "discipline": { "type": "string" },
+          "org": { "type": "string" },
+          "year": { "type": ["integer", "string"] }
+        }
+      }
+    }
+  }
+}

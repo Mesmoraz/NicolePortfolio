@@ -1,0 +1,43 @@
+# Testimonials and Press for Nicole
+# Add quotes, reviews, and press coverage here
+# Leave this file empty if you don't have testimonials yet
+
+testimonials:
+  - quote: "Nicole brings an extraordinary combination of technical skill and emotional authenticity to every performance. Her Wendla was both vulnerable and powerful."
+    source: "Jane Director"
+    role_or_title: "Director, Spring Awakening"
+    year: 2024
+    link: "" # Optional: link to full review
+    
+  - quote: "A charismatic performer with impeccable timing and natural stage presence. Nicole's Roxie Hart was magnetic and completely committed."
+    source: "Theatre Review Weekly"
+    role_or_title: "Review - Chicago Production"
+    year: 2023
+    link: "https://theatrereviewweekly.com/chicago-review" # TODO: Replace with actual link
+    
+  - quote: "Nicole is that rare performer who can seamlessly transition between genres while maintaining her unique artistic voice. Professional, prepared, and inspiring to work with."
+    source: "Michael Choreographer"
+    role_or_title: "Choreographer/Director"
+    year: 2023
+    link: ""
+
+press:
+  - headline: "Rising Star Nicole Shines in Regional Theatre"
+    publication: "Theatre Arts Magazine"
+    date: "2024-03-15"
+    excerpt: "Nicole's commanding stage presence and vocal versatility mark her as an artist to watch in the regional theatre scene."
+    link: "https://theatrearts.com/rising-stars-2024" # TODO: Replace with actual link
+    
+  - headline: "Local Actor Makes Mark in Independent Film"
+    publication: "NYC Arts Weekly"
+    date: "2024-01-20"
+    excerpt: "Nicole's transition from stage to screen demonstrates remarkable adaptability and natural screen presence."
+    link: ""
+
+# TODO for Nicole:
+# 1. Replace placeholder quotes with actual testimonials from directors, colleagues, or reviews
+# 2. Add real press coverage if available
+# 3. Update links to point to actual articles or reviews
+# 4. Remove this entire file if you don't have testimonials yet (the site will hide the Press page)
+# 5. Get permission from quoted individuals before including their testimonials
+# 6. Keep quotes professional and focused on your work and skills

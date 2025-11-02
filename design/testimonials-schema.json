@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Nicole's Testimonials Schema", 
+  "description": "JSON Schema for validating testimonials.yaml content",
+  "type": "object",
+  "properties": {
+    "testimonials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["quote", "source"],
+        "properties": {
+          "quote": { "type": "string" },
+          "source": { "type": "string" },
+          "role_or_title": { "type": "string" },
+          "year": { "type": ["integer", "string"] },
+          "link": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "press": {
+      "type": "array", 
+      "items": {
+        "type": "object",
+        "required": ["headline", "publication", "date"],
+        "properties": {
+          "headline": { "type": "string" },
+          "publication": { "type": "string" },
+          "date": { "type": "string" },
+          "excerpt": { "type": "string" },
+          "link": { "type": "string", "format": "uri" }
+        }
+      }
+    }
+  }
+}
