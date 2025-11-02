@@ -12,7 +12,8 @@
     "preview": "next build && next start",
     "test:e2e": "playwright test",
     "validate:resume": "ts-node scripts/validate-resume.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:build": "node scripts/test-build.js"
   },
   "dependencies": {
     "clsx": "^2.0.0",
