@@ -2,6 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui';
+import { getAssetPath } from '@/lib/utils';
 
 export function HeadshotHero() {
   return (
@@ -11,7 +12,7 @@ export function HeadshotHero() {
         <div className="order-2 lg:order-1">
           <div className="relative aspect-[3/4] max-w-md mx-auto">
             <Image
-              src="/headshots/nicole-blue.jpg"
+              src={getAssetPath("headshots/nicole-blue.jpg")}
               alt="Nicole - Professional Headshot"
               fill
               className="object-cover rounded-2xl shadow-xl"
