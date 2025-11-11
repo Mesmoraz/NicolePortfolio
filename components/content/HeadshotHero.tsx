@@ -11,7 +11,7 @@ export function HeadshotHero() {
         <div className="order-2 lg:order-1">
           <div className="relative aspect-[3/4] max-w-md mx-auto">
             <Image
-              src="/headshots/nicole-primary.svg"
+              src="/headshots/Nicole-McMillan-Headshot_Blue.JPG"
               alt="Nicole - Professional Headshot"
               fill
               className="object-cover rounded-2xl shadow-xl"
