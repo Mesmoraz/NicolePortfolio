@@ -76,7 +76,7 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
     <Card className="p-6 h-full">
       <blockquote className="space-y-4">
         <p className="text-lg italic text-gray-700 leading-relaxed">
-          "{testimonial.quote}"
+          &ldquo;{testimonial.quote}&rdquo;
         </p>
         <footer className="space-y-1">
           <cite className="font-semibold text-dark-umber not-italic">
@@ -178,7 +178,7 @@ export default function PressPage() {
               Press & Testimonials
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              What directors, colleagues, and critics are saying about Nicole's work.
+              What directors, colleagues, and critics are saying about Nicole&rsquo;s work.
             </p>
           </div>
 
@@ -219,8 +219,8 @@ export default function PressPage() {
                   Press & Testimonials Coming Soon
                 </h2>
                 <p className="text-gray-600 max-w-lg mx-auto">
-                  We're working on gathering testimonials and press coverage to showcase here.
-                  Check back soon for updates on Nicole's latest projects and reviews.
+                  We&rsquo;re working on gathering testimonials and press coverage to showcase here.
+                  Check back soon for updates on Nicole&rsquo;s latest projects and reviews.
                 </p>
               </div>
             </div>

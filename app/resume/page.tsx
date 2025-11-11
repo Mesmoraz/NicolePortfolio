@@ -1,8 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
-import { Section, Grid, Card } from '@/components/ui';
-import { readFileSync } from 'fs';
-import { join } from 'path';
+import { Section, Card } from '@/components/ui';
 
 export const metadata: Metadata = {
   title: 'Résumé — Nicole',
