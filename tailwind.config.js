@@ -8,11 +8,15 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        // Semantic palette tokens (mapped to new 5-color palette via CSS vars)
         'dark-umber': 'var(--color-dark-umber)',
         'persimmon': 'var(--color-persimmon)',
         'oxide': 'var(--color-oxide)',
         'brick': 'var(--color-brick)',
         'sand': 'var(--color-sand)',
+        // Direct palette tokens
+        'mustard': 'var(--color-mustard)',
+        'plum': 'var(--color-plum)',
       },
       fontFamily: {
         sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'sans-serif'],

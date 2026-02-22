@@ -14,14 +14,22 @@ A professional portfolio website built with Next.js 15, designed specifically fo
 
 ## 🎯 Brand Identity
 
-**Aesthetic**: Warm, charismatic, reliable; friendly and welcoming; serious and professional  
-**Brand Words**: Charisma, Reliable  
-**Color Palette**: 
-- Dark Umber (#412720) - Primary text and headings
-- Persimmon (#CF5729) - CTAs and accent elements  
-- Oxide (#562E25) - Secondary text
-- Brick (#AE3A1F) - Hover states
-- Sand (#B2745E) - Subtle accents
+**Aesthetic**: Vibrant, charismatic, reliable; artistic and welcoming; serious and professional
+**Brand Words**: Charisma, Reliable
+
+**Color Palette** (sourced from `palette.txt`):
+
+| Semantic Token | Palette Name | Hex | Usage |
+|---|---|---|---|
+| `dark-umber` | Yale Blue | `#093C51` | Primary text, headings, footer background |
+| `persimmon` | Blazing Flame | `#FC440F` | CTAs, accent links, focus rings |
+| `oxide` | Teal Mid | `#1a5e79` | Secondary text, subsection titles |
+| `brick` | Deep Flame | `#C83A0C` | Hover states |
+| `sand` | Lavender Grey | `#9999C3` | Taglines, decorative accents |
+| `mustard` | Mustard | `#FFD966` | Skill chips, highlight accents |
+| `plum` | Plum | `#E396DF` | Representation card, soft decorative use |
+
+Colors are defined in `design/tokens.css` as CSS variables and exposed to Tailwind via `tailwind.config.js`.
 
 ## 📁 Project Structure
 

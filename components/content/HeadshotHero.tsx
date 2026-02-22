@@ -29,7 +29,7 @@ export function HeadshotHero() {
               Nicole
             </h1>
             <p className="tagline text-sand">
-              Actor • Musical Theatre • Dance
+              Actor and Musical Theatre Professional
             </p>
           </div>
 
@@ -56,11 +56,11 @@ export function HeadshotHero() {
               <span>New York, NY</span>
             </div>
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 bg-persimmon rounded-full"></span>
+              <span className="w-2 h-2 bg-mustard rounded-full"></span>
               <span>Available for Representation</span>
             </div>
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 bg-persimmon rounded-full"></span>
+              <span className="w-2 h-2 bg-plum rounded-full"></span>
               <span>Union Eligible</span>
             </div>
           </div>

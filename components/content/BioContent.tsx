@@ -3,20 +3,15 @@
 import React from 'react';
 import { marked } from 'marked';
 
-// This would normally read from content/bio.md
-const bioContent = `# Bio Content for Nicole
-
-## Short Bio (75-100 words)
-Nicole is a New York–based actor and dancer—charismatic, reliable, and ready to work. With training in musical theatre, contemporary dance, and classical acting techniques, she brings versatility and depth to every role. Nicole's commitment to authentic storytelling and collaborative artistry has earned her recognition in regional theatre and independent film. She is not a cog in the machine, but an artist who believes in the transformative power of live performance.
-
-## Long Bio (300-400 words)
-Nicole is a dynamic performer based in New York City, where she has established herself as a versatile actor and dancer across theatre, film, and digital media. Her artistic journey began in childhood with dance training, evolving into a comprehensive performance education that encompasses musical theatre, contemporary movement, and method acting.
+// Long-form bio content displayed on the Bio page.
+// Short bio intentionally omitted here; use content/bio.md for reference only.
+const bioContent = `Nicole is a dynamic performer based in New York City, where she has established herself as a versatile actor and dancer across theatre, film, and digital media. Her artistic journey began in childhood with dance training, evolving into a comprehensive performance education that encompasses musical theatre, contemporary movement, and method acting.
 
 > "I believe theatre should challenge, comfort, and surprise audiences in equal measure."
 
 Recent credits include leading roles in regional productions of *Spring Awakening*, *Chicago*, and *The Wild Party*, where her ability to seamlessly blend dramatic intensity with musical precision has garnered critical acclaim. Her dance background, spanning ballet, jazz, contemporary, and hip-hop, informs her physicality as an actor and makes her particularly sought after for movement-heavy productions.
 
-              Nicole's approach to character development is deeply personal and method-driven. She draws from personal experience and extensive research to create authentic, three-dimensional portrayals that resonate with audiences. Directors frequently praise her professionalism, collaborative spirit, and ability to take direction while bringing her own creative insights to the rehearsal room.
+Nicole's approach to character development is methodical yet intuitive. She draws from personal experience and extensive research to create authentic, three-dimensional portrayals that resonate with audiences. Directors frequently praise her professionalism, collaborative spirit, and ability to take direction while bringing her own creative insights to the rehearsal room.
 
 In addition to stage work, Nicole has appeared in several independent films and web series, demonstrating her adaptability across mediums. Her on-camera work showcases the same commitment to authenticity that defines her theatrical performances, with a natural ease that translates beautifully to screen.
 
@@ -70,7 +65,7 @@ export function BioContent() {
               <h4 className="font-medium text-dark-umber mb-2">Dance</h4>
               <div className="flex flex-wrap gap-2">
                 {['Contemporary', 'Jazz', 'Ballet', 'Hip-Hop', 'Tap'].map((skill) => (
-                  <span key={skill} className="px-2 py-1 bg-sand/20 text-dark-umber text-xs rounded-full">
+                  <span key={skill} className="px-2 py-1 bg-mustard/30 text-dark-umber text-xs rounded-full">
                     {skill}
                   </span>
                 ))}
@@ -80,7 +75,7 @@ export function BioContent() {
               <h4 className="font-medium text-dark-umber mb-2">Other</h4>
               <div className="flex flex-wrap gap-2">
                 {['Stage Combat', 'Piano', 'Guitar', 'Valid License'].map((skill) => (
-                  <span key={skill} className="px-2 py-1 bg-sand/20 text-dark-umber text-xs rounded-full">
+                  <span key={skill} className="px-2 py-1 bg-mustard/30 text-dark-umber text-xs rounded-full">
                     {skill}
                   </span>
                 ))}
@@ -90,8 +85,8 @@ export function BioContent() {
         </div>
 
         {/* Representation Status */}
-        <div className="bg-persimmon/10 rounded-2xl p-6 border border-persimmon/20">
-          <h3 className="subsection-title mb-3 text-persimmon">Seeking Representation</h3>
+        <div className="bg-plum/10 rounded-2xl p-6 border border-plum/30">
+          <h3 className="subsection-title mb-3 text-dark-umber">Seeking Representation</h3>
           <p className="text-sm text-gray-700 mb-4">
             Open to working with agents and managers for theatre, film, and television opportunities.
           </p>

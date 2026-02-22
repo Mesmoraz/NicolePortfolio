@@ -1,11 +1,25 @@
 /* Design Tokens for Nicole's Portfolio */
 :root {
-  /* Brand Colors from headshot background */
-  --color-dark-umber: #412720;
-  --color-persimmon: #CF5729;
-  --color-oxide: #562E25;
-  --color-brick: #AE3A1F;
-  --color-sand: #B2745E;
+  /* Brand Colors — palette sourced from design/palette reference */
+  /* Semantic roles mapped to new 5-color palette:
+     dark-umber  → Yale Blue      (#093C51) — primary text, footer background
+     persimmon   → Blazing Flame  (#FC440F) — CTAs, accent links
+     oxide       → Teal Mid       (#1a5e79) — secondary text
+     brick       → Deep Flame     (#C83A0C) — hover states
+     sand        → Lavender Grey  (#9999C3) — decorative, taglines, chips
+  */
+  --color-dark-umber: #093C51;
+  --color-persimmon: #FC440F;
+  --color-oxide: #1a5e79;
+  --color-brick: #C83A0C;
+  --color-sand: #9999C3;
+
+  /* Extended palette — direct named tokens */
+  --color-mustard: #FFD966;
+  --color-plum: #E396DF;
+  --color-yale-blue: #093C51;
+  --color-blazing-flame: #FC440F;
+  --color-lavender-grey: #9999C3;
   
   /* Neutral palette */
   --color-white: #FFFFFF;
